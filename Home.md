@@ -24,23 +24,19 @@ INSTALLING KINGCALENDAR
 
 Delphi 10.2 Tokyo Instructions
 
-1. Using GitHub, download the project to the desired folder or download the ZIP 
-   archive and extract to the desired folder.
-2. Open the IDE
-3. For 32 bit - Add the path to the LIB32\RELEASE directory (or LIB32\DEBUG)
-4. For 64 bit - Add the path to the LIB64\RELEASE directory (or LIB64\DEBUG)
-5. For browsing path - Add the path to the Source directory.
-6. Open the KingCalD102All.groupproj project group.
-7. Change the Release of the runtime package to 32 bit and to either Release or Debug mode depending on
-   your preference based in step 1.
-8. Compile the non-DCL package.
-9. Change the Release of the designtime package to 32 bit and to either Release or Debug mode depending on
-   your preference based in step 1.
-10. Compile the designtime package.
-11. Right-click on the designtime package and select install.
-12. Change the Release of the runtime package to 64 bit and to either Release or Debug mode depending on
-   your preference based in step 1.
-13. Compile the runtime package.
+1. Using GitHub, download the project to the desired folder or download the ZIP archive and extract to the desired folder.
+Open the IDE and go to Tools > Options > Delphi Options > Library
+1. For 32 bit - Add the LIB25x32\RELEASE directory (or LIB25x32\DEBUG) to the Library Path
+1. For 64 bit - Add the LIB25x64\RELEASE directory (or LIB25x64\DEBUG) to the Library Path
+1. Add the SOURCE directory to the Browsing path. Close the Options.
+1. Open the KingCalD102All.groupproj project group.
+1. Change the Release of the runtime package to 32 bit and to either Release or Debug mode depending on your preference based in step 1.
+1. Compile the non-DCL package.
+1. Change the Release of the designtime package to 32 bit and to either Release or Debug mode depending on your preference based in step 1.
+1. Compile the designtime package.
+1. Right-click on the designtime package and select install.
+1. Change the Release of the runtime package to 64 bit and to either Release or Debug mode depending on your preference based in step 1.
+1. Compile the runtime package.
 
 REMOVING KINGCALENDAR
 
