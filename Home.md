@@ -1,8 +1,7 @@
+# KingCalendar Components for Delphi
+# Release v2.0 06/28/2018
 
-KingCalendar Components for Delphi
-Release v2.0 06/28/2018
-
-INTRODUCTION
+## INTRODUCTION
 
 KingCalendar is a calendar component for Delphi developed by Mark Lussier and
 his company AppVision. The component originated originated in Delphi 1.x, then 
@@ -19,10 +18,12 @@ be added.
 If you wish to contribute source code improvements, please contact Lance Rasmussen
 with the source changes.
 
+## Screen Shots
+
 [[https://github.com/K7LER/KingCal/blob/master/screenshots/demo.png|alt=KingCalDemo]]
 
 
-INSTALLING KINGCALENDAR
+## INSTALLING KINGCALENDAR
 
 Delphi 10.2 Tokyo Instructions
 
