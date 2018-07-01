@@ -26,7 +26,7 @@ with the source changes.
 [[https://github.com/K7LER/KingCal/blob/master/screenshots/dragdrop.png|alt=DragDrop]]
 [[https://github.com/K7LER/KingCal/blob/master/screenshots/navigational.png|alt=Navigation]]
 [[https://github.com/K7LER/KingCal/blob/master/screenshots/spinnercombolabels.png|alt=spinnercombolabels]]
-[[https://github.com/K7LER/KingCal/blob/master/screenshots/popup.png.png|alt=popup]]
+[[https://github.com/K7LER/KingCal/blob/master/screenshots/popup.png|alt=popup]]
 
 ## INSTALLING KING CALENDAR
 
