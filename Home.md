@@ -19,7 +19,8 @@ be added.
 If you wish to contribute source code improvements, please contact Lance Rasmussen
 with the source changes.
 
-![](KingCal/screenshots/demo.png)
+[[https://github.com/K7LER/KingCal/blob/master/screenshots/demo.png|alt=KingCalDemo]]
+
 
 INSTALLING KINGCALENDAR
 
