@@ -19,6 +19,7 @@ be added.
 If you wish to contribute source code improvements, please contact Lance Rasmussen
 with the source changes.
 
+![](KingCal/screenshots/demo.png)
 
 INSTALLING KINGCALENDAR
 
