@@ -23,7 +23,10 @@ with the source changes.
 ## Screen Shots
 
 [[https://github.com/K7LER/KingCal/blob/master/screenshots/demo.png|alt=KingCalDemo]]
-
+[[https://github.com/K7LER/KingCal/blob/master/screenshots/dragdrop.png|alt=DragDrop]]
+[[https://github.com/K7LER/KingCal/blob/master/screenshots/navigational.png|alt=Navigation]]
+[[https://github.com/K7LER/KingCal/blob/master/screenshots/spinnercombolabels.png|alt=spinnercombolabels]]
+[[https://github.com/K7LER/KingCal/blob/master/screenshots/popup.png.png|alt=popup]]
 
 ## INSTALLING KING CALENDAR
 
